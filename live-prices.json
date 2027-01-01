@@ -8,9 +8,9 @@
     "pack": 10,
     "price": 1090,
     "url": "https://www.sas.am/en/catalog/yaytso/209247/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 1540
+    "maxOrder": 1760
   },
   {
     "store": "sas",
@@ -21,10 +21,10 @@
     "pack": 500,
     "price": 185,
     "url": "https://www.sas.am/en/catalog/ovoshchi/61837/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 982920
+    "maxOrder": 946300
   },
   {
     "store": "sas",
@@ -35,10 +35,10 @@
     "pack": 500,
     "price": 1365,
     "url": "https://www.sas.am/en/catalog/ovoshchi/142490/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 454880
+    "maxOrder": 434110
   },
   {
     "store": "sas",
@@ -49,9 +49,9 @@
     "pack": 450,
     "price": 390,
     "url": "https://www.sas.am/en/catalog/matsoni/99010/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 14850
+    "maxOrder": 10800
   },
   {
     "store": "sas",
@@ -62,9 +62,9 @@
     "pack": 900,
     "price": 830,
     "url": "https://www.sas.am/en/catalog/matsoni/99078/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 115200
+    "maxOrder": 55800
   },
   {
     "store": "sas",
@@ -75,9 +75,9 @@
     "pack": 150,
     "price": 960,
     "url": "https://www.sas.am/en/catalog/armyanskiy_syr/179198/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 27750
+    "maxOrder": 19950
   },
   {
     "store": "sas",
@@ -88,9 +88,9 @@
     "pack": 400,
     "price": 1650,
     "url": "https://www.sas.am/en/catalog/armyanskiy_syr/306695/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 92800
+    "maxOrder": 87200
   },
   {
     "store": "sas",
@@ -101,9 +101,9 @@
     "pack": 550,
     "price": 820,
     "url": "https://www.sas.am/en/catalog/lavashhh/89836/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 128150
+    "maxOrder": 70400
   },
   {
     "store": "sas",
@@ -114,7 +114,7 @@
     "pack": 350,
     "price": 580,
     "url": "https://www.sas.am/en/catalog/khlopya_gerkules/958718/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 19250
   },
@@ -127,7 +127,7 @@
     "pack": 3000,
     "price": 2040,
     "url": "https://www.sas.am/en/catalog/ovoshchi/192144/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "maxOrder": 18650
@@ -141,10 +141,10 @@
     "pack": 1000,
     "price": 790,
     "url": "https://www.sas.am/en/catalog/ekzotika/19863/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 535960
+    "maxOrder": 518440
   },
   {
     "store": "sas",
@@ -155,10 +155,10 @@
     "pack": 500,
     "price": 565,
     "url": "https://www.sas.am/en/catalog/ekzotika/93058/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 275730
+    "maxOrder": 224660
   },
   {
     "store": "sas",
@@ -169,10 +169,10 @@
     "pack": 500,
     "price": 470,
     "url": "https://www.sas.am/en/catalog/frukty/209128/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 25810
+    "maxOrder": 24440
   },
   {
     "store": "sas",
@@ -183,10 +183,10 @@
     "pack": 500,
     "price": 1545,
     "url": "https://www.sas.am/en/catalog/ovoshchi/124700/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 359590
+    "maxOrder": 299850
   },
   {
     "store": "sas",
@@ -197,10 +197,10 @@
     "pack": 500,
     "price": 240,
     "url": "https://www.sas.am/en/catalog/ovoshchi/602859/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 123940
+    "maxOrder": 105970
   },
   {
     "store": "sas",
@@ -211,10 +211,10 @@
     "pack": 500,
     "price": 190,
     "url": "https://www.sas.am/en/catalog/ovoshchi/101039/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 401590
+    "maxOrder": 351200
   },
   {
     "store": "sas",
@@ -225,10 +225,10 @@
     "pack": 500,
     "price": 1475,
     "url": "https://www.sas.am/en/catalog/ovoshchi/132278/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 273910
+    "maxOrder": 236130
   },
   {
     "store": "sas",
@@ -239,9 +239,9 @@
     "pack": 1000,
     "price": 790,
     "url": "https://www.sas.am/en/catalog/ris/148718/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 107000
+    "maxOrder": 103000
   },
   {
     "store": "sas",
@@ -252,7 +252,7 @@
     "pack": 800,
     "price": 920,
     "url": "https://www.sas.am/en/catalog/blgur_krupa_pshenichnaya/2265/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 49600
   },
@@ -265,7 +265,7 @@
     "pack": 600,
     "price": 810,
     "url": "https://www.sas.am/en/catalog/fasol_chechevitsa/478610/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 19800
   },
@@ -278,9 +278,9 @@
     "pack": 1000,
     "price": 910,
     "url": "https://www.sas.am/en/catalog/rastitelnoe/98451/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 124000
+    "maxOrder": 118000
   },
   {
     "store": "sas",
@@ -291,9 +291,9 @@
     "pack": 400,
     "price": 290,
     "url": "https://www.sas.am/en/catalog/makaronyy/96279/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 51600
+    "maxOrder": 51200
   },
   {
     "store": "sas",
@@ -304,9 +304,9 @@
     "pack": 1000,
     "price": 290,
     "url": "https://www.sas.am/en/catalog/risovaya_kukuruznaya/102162/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 459000
+    "maxOrder": 450000
   },
   {
     "store": "sas",
@@ -317,10 +317,10 @@
     "pack": 2500,
     "price": 625,
     "url": "https://www.sas.am/en/catalog/ovoshchi/432145/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 186140
+    "maxOrder": 160030
   },
   {
     "store": "sas",
@@ -331,10 +331,10 @@
     "pack": 500,
     "price": 495,
     "url": "https://www.sas.am/en/catalog/ovoshchi/24333/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 92860
+    "maxOrder": 97550
   },
   {
     "store": "sas",
@@ -345,10 +345,10 @@
     "pack": 2500,
     "price": 4975,
     "url": "https://www.sas.am/en/catalog/ovoshchi/60646/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 75730
+    "maxOrder": 90640
   },
   {
     "store": "sas",
@@ -359,9 +359,9 @@
     "pack": 950,
     "price": 660,
     "url": "https://www.sas.am/en/catalog/moloko/100562/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 78850
+    "maxOrder": 40850
   },
   {
     "store": "sas",
@@ -372,9 +372,9 @@
     "pack": 180,
     "price": 1050,
     "url": "https://www.sas.am/en/catalog/slivochnoe_maslo/98643/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 37080
+    "maxOrder": 35640
   },
   {
     "store": "sas",
@@ -385,9 +385,9 @@
     "pack": 170,
     "price": 820,
     "url": "https://www.sas.am/en/catalog/tvorozhnye_izdeliya/7981/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 10880
+    "maxOrder": 9860
   },
   {
     "store": "sas",
@@ -398,9 +398,9 @@
     "pack": 450,
     "price": 480,
     "url": "https://www.sas.am/en/catalog/kefir/63789/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 31950
+    "maxOrder": 28800
   },
   {
     "store": "sas",
@@ -411,7 +411,7 @@
     "pack": 400,
     "price": 360,
     "url": "https://www.sas.am/en/catalog/grechka/540960/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 28400
   },
@@ -424,7 +424,7 @@
     "pack": 450,
     "price": 1120,
     "url": "https://www.sas.am/en/catalog/gorokh_popkorn/37008/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 30600
   },
@@ -437,7 +437,7 @@
     "pack": 400,
     "price": 1190,
     "url": "https://www.sas.am/en/catalog/frukty_ovoshchi_yagody/37078/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": false
   },
   {
@@ -449,9 +449,9 @@
     "pack": 150,
     "price": 3690,
     "url": "https://www.sas.am/en/catalog/orekhi/125894/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 15900
+    "maxOrder": 15750
   },
   {
     "store": "sas",
@@ -462,10 +462,10 @@
     "pack": 500,
     "price": 995,
     "url": "https://www.sas.am/en/catalog/ovoshchi/59789/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 65410
+    "maxOrder": 60130
   },
   {
     "store": "sas",
@@ -476,10 +476,10 @@
     "pack": 500,
     "price": 1775,
     "url": "https://www.sas.am/en/catalog/ovoshchi/526804/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 2130
+    "maxOrder": 560
   },
   {
     "store": "sas",
@@ -490,10 +490,10 @@
     "pack": 500,
     "price": 1245,
     "url": "https://www.sas.am/en/catalog/frukty/38261/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 16730
+    "maxOrder": 14290
   },
   {
     "store": "sas",
@@ -504,7 +504,7 @@
     "pack": 500,
     "price": 1675,
     "url": "https://www.sas.am/en/catalog/frukty/548919/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "maxOrder": 3700
@@ -518,10 +518,10 @@
     "pack": 300,
     "price": 885,
     "url": "https://www.sas.am/en/catalog/frukty/132475/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 26220
+    "maxOrder": 21550
   },
   {
     "store": "sas",
@@ -532,10 +532,10 @@
     "pack": 500,
     "price": 625,
     "url": "https://www.sas.am/en/catalog/frukty/30873/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 81690
+    "maxOrder": 42470
   },
   {
     "store": "sas",
@@ -546,9 +546,9 @@
     "pack": 260,
     "price": 5250,
     "url": "https://www.sas.am/en/catalog/frukty/243616/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 17420
+    "maxOrder": 14300
   },
   {
     "store": "sas",
@@ -559,10 +559,10 @@
     "pack": 500,
     "price": 1475,
     "url": "https://www.sas.am/en/catalog/ekzotika/517624/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 70720
+    "maxOrder": 55100
   },
   {
     "store": "sas",
@@ -573,10 +573,10 @@
     "pack": 500,
     "price": 1650,
     "url": "https://www.sas.am/en/catalog/ekzotika/526820/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 202650
+    "maxOrder": 181850
   },
   {
     "store": "sas",
@@ -587,9 +587,9 @@
     "pack": 480,
     "price": 520,
     "url": "https://www.sas.am/en/catalog/belyy/8065/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 132000
+    "maxOrder": 35520
   },
   {
     "store": "sas",
@@ -600,9 +600,9 @@
     "pack": 175,
     "price": 350,
     "url": "https://www.sas.am/en/catalog/belyy/8068/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 94500
+    "maxOrder": 88725
   },
   {
     "store": "sas",
@@ -613,9 +613,9 @@
     "pack": 400,
     "price": 480,
     "url": "https://www.sas.am/en/catalog/mannaya_krupa_polba/89004/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 17200
+    "maxOrder": 16400
   },
   {
     "store": "sas",
@@ -626,7 +626,7 @@
     "pack": 500,
     "price": 810,
     "url": "https://www.sas.am/en/catalog/mannaya_krupa_polba/88995/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 39500
   },
@@ -639,7 +639,7 @@
     "pack": 500,
     "price": 1250,
     "url": "https://www.sas.am/en/catalog/blgur_krupa_pshenichnaya/22122/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 43500
   },
@@ -652,9 +652,9 @@
     "pack": 500,
     "price": 670,
     "url": "https://www.sas.am/en/catalog/blgur_krupa_pshenichnaya/88976/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 123000
+    "maxOrder": 121500
   },
   {
     "store": "sas",
@@ -665,7 +665,7 @@
     "pack": 1000,
     "price": 1090,
     "url": "https://www.sas.am/en/catalog/blgur_krupa_pshenichnaya/89026/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 70000
   },
@@ -678,9 +678,9 @@
     "pack": 400,
     "price": 680,
     "url": "https://www.sas.am/en/catalog/vermishel_lapsha/95970/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 40400
+    "maxOrder": 39600
   },
   {
     "store": "sas",
@@ -691,9 +691,9 @@
     "pack": 500,
     "price": 820,
     "url": "https://www.sas.am/en/catalog/vermishel_lapsha/96131/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 136500
+    "maxOrder": 135500
   },
   {
     "store": "sas",
@@ -704,7 +704,7 @@
     "pack": 450,
     "price": 1080,
     "url": "https://www.sas.am/en/catalog/fasol_chechevitsa/201978/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 43200
   },
@@ -717,9 +717,9 @@
     "pack": 450,
     "price": 760,
     "url": "https://www.sas.am/en/catalog/baklazhan/189021/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 19350
+    "maxOrder": 18900
   },
   {
     "store": "sas",
@@ -730,7 +730,7 @@
     "pack": 400,
     "price": 1030,
     "url": "https://www.sas.am/en/catalog/baklazhan/780272/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 33600
   },
@@ -741,11 +741,11 @@
     "title": "Tomato paste \"Artfood\" 270g",
     "unit": "g",
     "pack": 270,
-    "price": 530,
+    "price": 590,
     "url": "https://www.sas.am/en/catalog/pasta_tomatnaya/130634/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 73710
+    "maxOrder": 70740
   },
   {
     "store": "sas",
@@ -754,11 +754,11 @@
     "title": "Tomato paste \"Artfood\" 750g",
     "unit": "g",
     "pack": 750,
-    "price": 1040,
+    "price": 1150,
     "url": "https://www.sas.am/en/catalog/pasta_tomatnaya/130638/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 81000
+    "maxOrder": 79500
   },
   {
     "store": "sas",
@@ -767,11 +767,11 @@
     "title": "Tomato paste \"MAP\" 260g",
     "unit": "g",
     "pack": 260,
-    "price": 590,
+    "price": 650,
     "url": "https://www.sas.am/en/catalog/pasta_tomatnaya/130671/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 58760
+    "maxOrder": 57980
   },
   {
     "store": "sas",
@@ -782,10 +782,10 @@
     "pack": 100,
     "price": 755,
     "url": "https://www.sas.am/en/catalog/orekhi/99926/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 327560
+    "maxOrder": 313140
   },
   {
     "store": "sas",
@@ -796,7 +796,7 @@
     "pack": 200,
     "price": 580,
     "url": "https://www.sas.am/en/catalog/semechki/923303/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 43400
   },
@@ -809,9 +809,9 @@
     "pack": 150,
     "price": 490,
     "url": "https://www.sas.am/en/catalog/spicess/511406/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 5700
+    "maxOrder": 5550
   },
   {
     "store": "sas",
@@ -822,7 +822,7 @@
     "pack": 750,
     "price": 3950,
     "url": "https://www.sas.am/en/catalog/armyanskiy_mjod/99372/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 13500
   },
@@ -835,7 +835,7 @@
     "pack": 950,
     "price": 4990,
     "url": "https://www.sas.am/en/catalog/armyanskiy_mjod/99373/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 36100
   },
@@ -848,7 +848,7 @@
     "pack": 350,
     "price": 1050,
     "url": "https://www.sas.am/en/catalog/dzhem/961334/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 5250
   },
@@ -861,7 +861,7 @@
     "pack": 360,
     "price": 1490,
     "url": "https://www.sas.am/en/catalog/dzhem/608592/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 21960
   },
@@ -874,9 +874,9 @@
     "pack": 40,
     "price": 440,
     "url": "https://www.sas.am/en/catalog/spicess/7615/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 4360
+    "maxOrder": 4240
   },
   {
     "store": "sas",
@@ -887,7 +887,7 @@
     "pack": 500,
     "price": 2590,
     "url": "https://www.sas.am/en/catalog/rastitelnoe/3349/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 15500
   },
@@ -900,7 +900,7 @@
     "pack": 250,
     "price": 2990,
     "url": "https://www.sas.am/en/catalog/rastitelnoe/3363/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 750
   },
@@ -913,7 +913,7 @@
     "pack": 150,
     "price": 2350,
     "url": "https://www.sas.am/en/catalog/sous/169094/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 7050
   },
@@ -926,9 +926,9 @@
     "pack": 130,
     "price": 330,
     "url": "https://www.sas.am/en/catalog/yogurt_puding/655813/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 23010
+    "maxOrder": 14300
   },
   {
     "store": "sas",
@@ -939,9 +939,9 @@
     "pack": 250,
     "price": 430,
     "url": "https://www.sas.am/en/catalog/yogurt_puding/59594/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 7250
+    "maxOrder": 4250
   },
   {
     "store": "sas",
@@ -952,9 +952,9 @@
     "pack": 90,
     "price": 210,
     "url": "https://www.sas.am/en/catalog/smetana/165629/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 5040
+    "maxOrder": 4410
   },
   {
     "store": "sas",
@@ -965,9 +965,9 @@
     "pack": 180,
     "price": 420,
     "url": "https://www.sas.am/en/catalog/smetana/165627/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 9180
+    "maxOrder": 6660
   },
   {
     "store": "sas",
@@ -978,9 +978,9 @@
     "pack": 400,
     "price": 840,
     "url": "https://www.sas.am/en/catalog/smetana/165628/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 130400
+    "maxOrder": 52400
   },
   {
     "store": "sas",
@@ -991,9 +991,9 @@
     "pack": 500,
     "price": 670,
     "url": "https://www.sas.am/en/catalog/slivki_kokteyl/321213/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 55500
+    "maxOrder": 49500
   },
   {
     "store": "sas",
@@ -1004,10 +1004,10 @@
     "pack": 100,
     "price": 1050,
     "url": "https://www.sas.am/en/catalog/importnyy_syr/179670/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 111960
+    "maxOrder": 109800
   },
   {
     "store": "sas",
@@ -1018,10 +1018,10 @@
     "pack": 300,
     "price": 1035,
     "url": "https://www.sas.am/en/catalog/armyanskiy_syr/180448/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 199100
+    "maxOrder": 190800
   },
   {
     "store": "sas",
@@ -1032,10 +1032,10 @@
     "pack": 400,
     "price": 2060,
     "url": "https://www.sas.am/en/catalog/armyanskiy_syr/932542/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 41580
+    "maxOrder": 38160
   },
   {
     "store": "sas",
@@ -1046,9 +1046,9 @@
     "pack": 500,
     "price": 2790,
     "url": "https://www.sas.am/en/catalog/armyanskiy_syr/4519/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 12500
+    "maxOrder": 11000
   },
   {
     "store": "sas",
@@ -1059,7 +1059,7 @@
     "pack": 100,
     "price": 980,
     "url": "https://www.sas.am/en/catalog/armyanskiy_syr/4517/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 400
   },
@@ -1072,9 +1072,9 @@
     "pack": 1000,
     "price": 3150,
     "url": "https://www.sas.am/en/catalog/kuritsa/125168/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 32000
+    "maxOrder": 24000
   },
   {
     "store": "sas",
@@ -1085,7 +1085,7 @@
     "pack": 300,
     "price": 7690,
     "url": "https://www.sas.am/en/catalog/zamorozhennaya_ryba/486612/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 16200
   },
@@ -1098,7 +1098,7 @@
     "pack": 200,
     "price": 9790,
     "url": "https://www.sas.am/en/catalog/zamorozhennaya_ryba/597249/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 6200
   },
@@ -1111,9 +1111,9 @@
     "pack": 300,
     "price": 5990,
     "url": "https://www.sas.am/en/catalog/moreprodukt/844617/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 7500
+    "maxOrder": 6600
   },
   {
     "store": "sas",
@@ -1124,7 +1124,7 @@
     "pack": 200,
     "price": 1690,
     "url": "https://www.sas.am/en/catalog/importnyy_syr/190035/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": false
   },
   {
@@ -1136,9 +1136,9 @@
     "pack": 400,
     "price": 1090,
     "url": "https://www.sas.am/en/catalog/frukty_ovoshchi_yagody/193017/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 91600
+    "maxOrder": 89600
   },
   {
     "store": "sas",
@@ -1149,10 +1149,10 @@
     "pack": 1000,
     "price": 650,
     "url": "https://www.sas.am/en/catalog/ovoshchi/60621/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 49610
+    "maxOrder": 43960
   },
   {
     "store": "sas",
@@ -1163,7 +1163,7 @@
     "pack": 1000,
     "price": 6750,
     "url": "https://www.sas.am/en/catalog/kuritsa/852263/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "maxOrder": 4670
@@ -1177,9 +1177,9 @@
     "pack": 190,
     "price": 480,
     "url": "https://www.sas.am/en/catalog/gorchitsa_khren_chaman/37216/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 5700
+    "maxOrder": 4750
   },
   {
     "store": "sas",
@@ -1190,9 +1190,9 @@
     "pack": 100,
     "price": 310,
     "url": "https://www.sas.am/en/catalog/gorchitsa_khren_chaman/37226/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 1700
+    "maxOrder": 800
   },
   {
     "store": "sas",
@@ -1203,9 +1203,9 @@
     "pack": 250,
     "price": 2390,
     "url": "https://www.sas.am/en/catalog/rastitelnoe/98161/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 19000
+    "maxOrder": 18750
   },
   {
     "store": "sas",
@@ -1216,9 +1216,9 @@
     "pack": 500,
     "price": 3990,
     "url": "https://www.sas.am/en/catalog/rastitelnoe/98162/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 33000
+    "maxOrder": 31000
   },
   {
     "store": "sas",
@@ -1229,9 +1229,9 @@
     "pack": 250,
     "price": 1630,
     "url": "https://www.sas.am/en/catalog/rastitelnoe/832792/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 11000
+    "maxOrder": 10750
   },
   {
     "store": "sas",
@@ -1242,7 +1242,7 @@
     "pack": 246,
     "price": 1090,
     "url": "https://www.sas.am/en/catalog/drugie_ovoschnye_konservy/917608/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": false,
     "labelPack": 410
   },
@@ -1255,7 +1255,7 @@
     "pack": 160,
     "price": 890,
     "url": "https://www.sas.am/en/catalog/goroshek/917602/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 195,
     "maxOrder": 29920
@@ -2080,7 +2080,7 @@
     "pack": 400,
     "price": 1890,
     "url": "https://parma.am/en/product/product?slug=syr-yeremyan-products-lori-400g_20329",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2092,7 +2092,7 @@
     "pack": 1000,
     "price": 280,
     "url": "https://parma.am/en/product/product?slug=cabbage-kg_14324",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 2000,
@@ -2107,7 +2107,7 @@
     "pack": 1000,
     "price": 650,
     "url": "https://parma.am/en/product/product?slug=cabbage-red-kg_14487",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1200,
@@ -2122,7 +2122,7 @@
     "pack": 1000,
     "price": 240,
     "url": "https://parma.am/en/product/product?slug=onion-white-kg-sh_85119",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -2137,7 +2137,7 @@
     "pack": 1000,
     "price": 650,
     "url": "https://parma.am/en/product/product?slug=yellow-onion-kg_14405",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -2152,7 +2152,7 @@
     "pack": 1000,
     "price": 165,
     "url": "https://www.yerevan-city.am/shop/product-details/13674",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 3000,
@@ -2167,7 +2167,7 @@
     "pack": 1000,
     "price": 295,
     "url": "https://www.yerevan-city.am/shop/product-details/16805",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 2000,
@@ -2182,7 +2182,7 @@
     "pack": 1000,
     "price": 245,
     "url": "https://www.yerevan-city.am/shop/product-details/51789",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 2000,
@@ -2197,7 +2197,7 @@
     "pack": 1000,
     "price": 295,
     "url": "https://www.yerevan-city.am/shop/product-details/12085",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 700,
@@ -2212,7 +2212,7 @@
     "pack": 1000,
     "price": 395,
     "url": "https://www.yerevan-city.am/shop/product-details/51772",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -2227,7 +2227,7 @@
     "pack": 1000,
     "price": 3050,
     "url": "https://www.yerevan-city.am/shop/product-details/7345",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 700,
@@ -2242,7 +2242,7 @@
     "pack": 1000,
     "price": 1990,
     "url": "https://yerevan-city.am/shop/product-details/12360",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 800,
@@ -2257,7 +2257,7 @@
     "pack": 300,
     "price": 1450,
     "url": "https://www.yerevan-city.am/shop/product-details/155696",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2269,7 +2269,7 @@
     "pack": 300,
     "price": 400,
     "url": "https://www.yerevan-city.am/shop/product-details/81417",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2281,7 +2281,7 @@
     "pack": 250,
     "price": 320,
     "url": "https://www.yerevan-city.am/shop/product-details/53155",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2293,7 +2293,7 @@
     "pack": 500,
     "price": 255,
     "url": "https://www.yerevan-city.am/shop/product-details/64910",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2305,7 +2305,7 @@
     "pack": 100,
     "price": 270,
     "url": "https://www.yerevan-city.am/shop/product-details/1280",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2317,7 +2317,7 @@
     "pack": 450,
     "price": 930,
     "url": "https://www.yerevan-city.am/shop/product-details/11467",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2329,7 +2329,7 @@
     "pack": 300,
     "price": 1180,
     "url": "https://www.yerevan-city.am/shop/product-details/167714",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2341,7 +2341,7 @@
     "pack": 300,
     "price": 1150,
     "url": "https://parma.am/en/product/product?slug=spinach-planeta-vitaminov-frozen-300g_19847",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2353,7 +2353,7 @@
     "pack": 100,
     "price": 320,
     "url": "https://parma.am/en/product/product?slug=mustard-katyusha-100g_11743",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2365,7 +2365,7 @@
     "pack": 500,
     "price": 450,
     "url": "https://parma.am/en/product/product?slug=lavash-parma-sliced-500g_87634",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2377,7 +2377,7 @@
     "pack": 1000,
     "price": 3550,
     "url": "https://parma.am/en/product/product?slug=chicken-breast-without-bone-kg_82774",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -2392,7 +2392,7 @@
     "pack": 10,
     "price": 1120,
     "url": "https://parma.am/en/product/product?slug=eggs-nature-food-10pcs_77705",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2404,7 +2404,7 @@
     "pack": 1000,
     "price": 2340,
     "url": "https://parma.am/en/product/product?slug=pear-garni-kg_85130",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 350,
@@ -2419,7 +2419,7 @@
     "pack": 1000,
     "price": 1380,
     "url": "https://parma.am/en/product/product?slug=pear-malacha-kg_14334",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 400,
@@ -2434,7 +2434,7 @@
     "pack": 1000,
     "price": 1640,
     "url": "https://parma.am/en/product/product?slug=oranges-greek-kg_47931",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -2449,7 +2449,7 @@
     "pack": 1000,
     "price": 920,
     "url": "https://parma.am/en/product/product?slug=peaches-kg-sh_84959",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -2464,7 +2464,7 @@
     "pack": 1000,
     "price": 6780,
     "url": "https://parma.am/en/product/product?slug=apricot-shalakh-large-kg_37921",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -2479,7 +2479,7 @@
     "pack": 1000,
     "price": 1950,
     "url": "https://parma.am/en/product/product?slug=plum-kg-sh_84950",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 150,
@@ -2494,7 +2494,7 @@
     "pack": 1000,
     "price": 1100,
     "url": "https://parma.am/en/product/product?slug=grapes-palchik-kg_14012",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -2509,7 +2509,7 @@
     "pack": 1000,
     "price": 3280,
     "url": "https://parma.am/en/product/product?slug=celery-root_36017",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 700,
@@ -2524,7 +2524,7 @@
     "pack": 1000,
     "price": 5090,
     "url": "https://parma.am/en/product/product?slug=potatoes-sweet-kg_52113",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 400,
@@ -2539,7 +2539,7 @@
     "pack": 200,
     "price": 250,
     "url": "https://parma.am/en/product/product?slug=bread-parma-toast-200g_88382",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2551,7 +2551,7 @@
     "pack": 480,
     "price": 300,
     "url": "https://parma.am/en/product/product?slug=bread-%60parma%60-matnaqash-480g_87197",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2563,7 +2563,7 @@
     "pack": 300,
     "price": 200,
     "url": "https://parma.am/en/product/product?slug=bread-parma-rye-loaf-300g_86907",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2575,9 +2575,8 @@
     "pack": 550,
     "price": 310,
     "url": "https://parma.am/en/product/product?slug=bread-pano-rye-550g_12080",
-    "observed": "2026-12-31",
-    "available": true,
-    "expires": "2026-12-31"
+    "observed": "2027-01-01",
+    "available": true
   },
   {
     "store": "parma",
@@ -2588,7 +2587,7 @@
     "pack": 900,
     "price": 950,
     "url": "https://parma.am/en/product/product?slug=millet-mistral-900g_31003",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2600,7 +2599,7 @@
     "pack": 700,
     "price": 820,
     "url": "https://parma.am/en/product/product?slug=millet-yarmarka-700g_57487",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2612,7 +2611,7 @@
     "pack": 500,
     "price": 510,
     "url": "https://parma.am/en/product/product?slug=barley-corn-maranik-500g_7546",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2624,7 +2623,7 @@
     "pack": 400,
     "price": 450,
     "url": "https://parma.am/en/product/product?slug=semolina-maranik-400g_7545",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2636,7 +2635,7 @@
     "pack": 500,
     "price": 1160,
     "url": "https://parma.am/en/product/product?slug=couscous-divella-500g_63790",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2648,7 +2647,7 @@
     "pack": 500,
     "price": 1290,
     "url": "https://parma.am/en/product/product?slug=couscous-colavita-500g_86042",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2660,7 +2659,7 @@
     "pack": 350,
     "price": 1890,
     "url": "https://parma.am/en/product/product?slug=quinoa-arji-assorti-350g_63537",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2672,7 +2671,7 @@
     "pack": 500,
     "price": 3150,
     "url": "https://parma.am/en/product/product?slug=quinoa-mistral-500g_68716",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2684,7 +2683,7 @@
     "pack": 450,
     "price": 1030,
     "url": "https://parma.am/en/product/product?slug=lentil-mistral-green-450g_13184",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2696,7 +2695,7 @@
     "pack": 130,
     "price": 320,
     "url": "https://parma.am/en/product/product?slug=yogurt-yeremyan-products-greek-2-130g_17089",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2708,7 +2707,7 @@
     "pack": 90,
     "price": 200,
     "url": "https://parma.am/en/product/product?slug=sour-cream-marianna-18-90g_3385",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2720,7 +2719,7 @@
     "pack": 180,
     "price": 400,
     "url": "https://parma.am/en/product/product?slug=sour-cream-marianna-18-180g_3386",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2732,7 +2731,7 @@
     "pack": 400,
     "price": 820,
     "url": "https://parma.am/en/product/product?slug=sour-cream-marianna-18-400g_3387",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2744,7 +2743,7 @@
     "pack": 330,
     "price": 450,
     "url": "https://parma.am/en/product/product?slug=cream-chanakh-10-330ml_18420",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2756,7 +2755,7 @@
     "pack": 500,
     "price": 670,
     "url": "https://parma.am/en/product/product?slug=cream-%60marianna%60-10-500ml_95854",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2768,7 +2767,7 @@
     "pack": 400,
     "price": 1890,
     "url": "https://parma.am/en/product/product?slug=cheese-yeremyan-products-lori-400g_20329",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2780,7 +2779,7 @@
     "pack": 1000,
     "price": 3700,
     "url": "https://parma.am/en/product/product?slug=cheese-saro-lori-50-kg_14685",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 400,
@@ -2795,7 +2794,7 @@
     "pack": 100,
     "price": 930,
     "url": "https://parma.am/en/product/product?slug=cheese-dili-mozzarella-45-100g_81886",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2807,7 +2806,7 @@
     "pack": 500,
     "price": 2250,
     "url": "https://parma.am/en/product/product?slug=cheese-yeremyan-products-mozzarella-50-500g_20492",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2819,7 +2818,7 @@
     "pack": 1000,
     "price": 920,
     "url": "https://parma.am/en/product/product?slug=apple-golden-small-kg_14769",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 400,
@@ -2834,7 +2833,7 @@
     "pack": 1000,
     "price": 470,
     "url": "https://parma.am/en/product/product?slug=carrot-kg_13778",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -2849,7 +2848,7 @@
     "pack": 1000,
     "price": 2730,
     "url": "https://parma.am/en/product/product?slug=tomato-kg_13839",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 250,
@@ -2864,7 +2863,7 @@
     "pack": 1000,
     "price": 2340,
     "url": "https://parma.am/en/product/product?slug=pepper-colorful-kg-sh_85088",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -2879,7 +2878,7 @@
     "pack": 1000,
     "price": 1690,
     "url": "https://parma.am/en/product/product?slug=zucchini-kg-sh_86035",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 100,
@@ -2894,7 +2893,7 @@
     "pack": 1000,
     "price": 3640,
     "url": "https://parma.am/en/product/product?slug=garlic-kg_14020",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -2909,7 +2908,7 @@
     "pack": 1000,
     "price": 370,
     "url": "https://parma.am/en/product/product?slug=potatoes-kg_14120",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -2924,7 +2923,7 @@
     "pack": 1000,
     "price": 280,
     "url": "https://parma.am/en/product/product?slug=pumpkin-kg_13819",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 800,
@@ -2939,7 +2938,7 @@
     "pack": 500,
     "price": 1390,
     "url": "https://parma.am/en/product/product?slug=lentil-maranik-red-500g_7534",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2951,7 +2950,7 @@
     "pack": 500,
     "price": 460,
     "url": "https://parma.am/en/product/product?slug=buckwheat-barekendan-500g_19180",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2963,7 +2962,7 @@
     "pack": 750,
     "price": 960,
     "url": "https://www.yerevan-city.am/shop/product-details/158710",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -2975,7 +2974,7 @@
     "pack": 1000,
     "price": 1990,
     "url": "https://yerevan-city.am/shop/product-details/14437",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -2990,7 +2989,7 @@
     "pack": 1000,
     "price": 795,
     "url": "https://yerevan-city.am/shop/product-details/12059",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -3005,7 +3004,7 @@
     "pack": 500,
     "price": 1190,
     "url": "https://yerevan-city.am/shop/product-details/13567",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3032,7 +3031,7 @@
     "pack": 450,
     "price": 600,
     "url": "https://www.yerevan-city.am/shop/product-details/19100",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3044,7 +3043,7 @@
     "pack": 1000,
     "price": 595,
     "url": "https://www.yerevan-city.am/shop/product-details/13457",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -3059,7 +3058,7 @@
     "pack": 400,
     "price": 490,
     "url": "https://www.yerevan-city.am/shop/product-details/15692",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3071,7 +3070,7 @@
     "pack": 1000,
     "price": 630,
     "url": "https://www.yerevan-city.am/shop/product-details/178605",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1500,
@@ -3086,7 +3085,7 @@
     "pack": 1000,
     "price": 1090,
     "url": "https://www.yerevan-city.am/shop/product-details/26217",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -3101,7 +3100,7 @@
     "pack": 500,
     "price": 240,
     "url": "https://www.yerevan-city.am/shop/product-details/134187",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3113,7 +3112,7 @@
     "pack": 400,
     "price": 250,
     "url": "https://www.yerevan-city.am/shop/product-details/19830",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3125,7 +3124,7 @@
     "pack": 450,
     "price": 1140,
     "url": "https://www.yerevan-city.am/shop/product-details/11490",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3137,7 +3136,7 @@
     "pack": 400,
     "price": 590,
     "url": "https://www.yerevan-city.am/shop/product-details/3463",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3149,7 +3148,7 @@
     "pack": 1000,
     "price": 2690,
     "url": "https://www.yerevan-city.am/shop/product-details/11072",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3161,7 +3160,7 @@
     "pack": 1000,
     "price": 1590,
     "url": "https://www.yerevan-city.am/shop/product-details/19165",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -3176,7 +3175,7 @@
     "pack": 1000,
     "price": 1890,
     "url": "https://www.yerevan-city.am/shop/product-details/19167",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 2000,
@@ -3191,7 +3190,7 @@
     "pack": 1000,
     "price": 145,
     "url": "https://www.yerevan-city.am/shop/product-details/18266",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 3000,
@@ -3206,7 +3205,7 @@
     "pack": 1000,
     "price": 195,
     "url": "https://www.yerevan-city.am/shop/product-details/3284",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1300,
@@ -3221,7 +3220,7 @@
     "pack": 200,
     "price": 1450,
     "url": "https://www.yerevan-city.am/shop/product-details/33327",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3233,7 +3232,7 @@
     "pack": 1000,
     "price": 1890,
     "url": "https://www.yerevan-city.am/shop/product-details/25629",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -3248,7 +3247,7 @@
     "pack": 450,
     "price": 465,
     "url": "https://www.yerevan-city.am/shop/product-details/16388",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3260,7 +3259,7 @@
     "pack": 170,
     "price": 750,
     "url": "https://www.yerevan-city.am/shop/product-details/159757",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3272,7 +3271,7 @@
     "pack": 500,
     "price": 260,
     "url": "https://www.yerevan-city.am/shop/product-details/19812",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3284,7 +3283,7 @@
     "pack": 300,
     "price": 750,
     "url": "https://www.yerevan-city.am/shop/product-details/176252",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3296,7 +3295,7 @@
     "pack": 1000,
     "price": 595,
     "url": "https://www.yerevan-city.am/shop/product-details/4456",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -3311,7 +3310,7 @@
     "pack": 450,
     "price": 970,
     "url": "https://www.yerevan-city.am/shop/product-details/90387",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3323,7 +3322,7 @@
     "pack": 1000,
     "price": 895,
     "url": "https://www.yerevan-city.am/shop/product-details/19819",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": false,
     "weight": true,
     "minWeight": 1000,
@@ -3353,7 +3352,7 @@
     "pack": 1000,
     "price": 595,
     "url": "https://www.yerevan-city.am/shop/product-details/17209",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -3368,7 +3367,7 @@
     "pack": 1000,
     "price": 695,
     "url": "https://www.yerevan-city.am/shop/product-details/8030",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -3383,7 +3382,7 @@
     "pack": 1000,
     "price": 945,
     "url": "https://www.yerevan-city.am/shop/product-details/6365",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 850,
@@ -3398,7 +3397,7 @@
     "pack": 1000,
     "price": 1890,
     "url": "https://www.yerevan-city.am/shop/product-details/26288",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 700,
@@ -3413,7 +3412,7 @@
     "pack": 100,
     "price": 1090,
     "url": "https://www.yerevan-city.am/shop/product-details/173306",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3425,7 +3424,7 @@
     "pack": 200,
     "price": 1550,
     "url": "https://www.yerevan-city.am/shop/product-details/14387",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3437,7 +3436,7 @@
     "pack": 50,
     "price": 460,
     "url": "https://www.yerevan-city.am/shop/product-details/18910",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3449,7 +3448,7 @@
     "pack": 454,
     "price": 2350,
     "url": "https://www.yerevan-city.am/shop/product-details/15347",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3461,7 +3460,7 @@
     "pack": 150,
     "price": 750,
     "url": "https://www.yerevan-city.am/shop/product-details/86802",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3473,7 +3472,7 @@
     "pack": 300,
     "price": 760,
     "url": "https://www.yerevan-city.am/shop/product-details/3212",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3485,7 +3484,7 @@
     "pack": 30,
     "price": 220,
     "url": "https://www.yerevan-city.am/shop/product-details/2895",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3497,7 +3496,7 @@
     "pack": 150,
     "price": 2590,
     "url": "https://www.yerevan-city.am/shop/product-details/7430",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3509,7 +3508,7 @@
     "pack": 400,
     "price": 920,
     "url": "https://www.yerevan-city.am/shop/product-details/90673",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3521,7 +3520,7 @@
     "pack": 130,
     "price": 550,
     "url": "https://www.yerevan-city.am/shop/product-details/90428",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3533,7 +3532,7 @@
     "pack": 200,
     "price": 590,
     "url": "https://www.yerevan-city.am/shop/product-details/159974",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3545,7 +3544,7 @@
     "pack": 200,
     "price": 2490,
     "url": "https://www.yerevan-city.am/shop/product-details/170837",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3557,7 +3556,7 @@
     "pack": 200,
     "price": 770,
     "url": "https://www.yerevan-city.am/shop/product-details/176231",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3569,7 +3568,7 @@
     "pack": 125,
     "price": 880,
     "url": "https://www.yerevan-city.am/shop/product-details/175247",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3581,7 +3580,7 @@
     "pack": 400,
     "price": 990,
     "url": "https://www.yerevan-city.am/shop/product-details/76537",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3593,7 +3592,7 @@
     "pack": 450,
     "price": 380,
     "url": "https://parma.am/en/product/product?slug=matzoon-biokat-1-450g_4507",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3605,7 +3604,7 @@
     "pack": 1000,
     "price": 5580,
     "url": "https://parma.am/en/product/product?slug=cucumber-cherry-kg_14075",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -3620,7 +3619,7 @@
     "pack": 1000,
     "price": 920,
     "url": "https://parma.am/en/product/product?slug=banana-dole-kg_13798",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 400,
@@ -3635,7 +3634,7 @@
     "pack": 500,
     "price": 2490,
     "url": "https://parma.am/en/product/product?slug=rice-gallo-arborio-round-500g_71281",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3647,7 +3646,7 @@
     "pack": 450,
     "price": 570,
     "url": "https://parma.am/en/product/product?slug=bulgur-voske-djraghatc-450g_2013",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3659,7 +3658,7 @@
     "pack": 500,
     "price": 1090,
     "url": "https://parma.am/en/product/product?slug=pasta-rummo-n13-linguine-500g_10346",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3671,7 +3670,7 @@
     "pack": 1000,
     "price": 1030,
     "url": "https://parma.am/en/product/product?slug=flour-arter-wheat-1kg_18786",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3683,9 +3682,8 @@
     "pack": 1000,
     "price": 3170,
     "url": "https://parma.am/en/product/product?slug=vegetable-oil-pietro-coricelli-of-sunflower-1l-_18225",
-    "observed": "2026-12-31",
-    "available": true,
-    "expires": "2026-12-31"
+    "observed": "2027-01-01",
+    "available": true
   },
   {
     "store": "parma",
@@ -3696,7 +3694,7 @@
     "pack": 1000,
     "price": 390,
     "url": "https://parma.am/en/product/product?slug=beetroot-kg-sh_84941",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -3711,7 +3709,7 @@
     "pack": 1000,
     "price": 2800,
     "url": "https://parma.am/en/product/product?slug=cauliflower-kg_14081",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 100,
@@ -3726,7 +3724,7 @@
     "pack": 750,
     "price": 990,
     "url": "https://parma.am/en/product/product?slug=milk-yeremyan-products-3%E2%80%A42-750ml_86746",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3738,9 +3736,8 @@
     "pack": 200,
     "price": 1290,
     "url": "https://parma.am/en/product/product?slug=butter-lurpak-82-200g_11890",
-    "observed": "2026-12-31",
-    "available": true,
-    "expires": "2026-12-31"
+    "observed": "2027-01-01",
+    "available": true
   },
   {
     "store": "parma",
@@ -3751,7 +3748,7 @@
     "pack": 250,
     "price": 330,
     "url": "https://parma.am/en/product/product?slug=kefir-ani-2%E2%80%A45-250ml_1688",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3763,7 +3760,7 @@
     "pack": 300,
     "price": 650,
     "url": "https://parma.am/en/product/product?slug=peas-planeta-vitaminov-frozen-300g_21716",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3775,7 +3772,7 @@
     "pack": 150,
     "price": 2350,
     "url": "https://parma.am/en/product/product?slug=walnuts-fatina-150g_26313",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3787,7 +3784,7 @@
     "pack": 500,
     "price": 4750,
     "url": "https://parma.am/en/product/product?slug=ground-beef-primebeef-500g_21752",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3799,7 +3796,7 @@
     "pack": 1000,
     "price": 1820,
     "url": "https://parma.am/en/product/product?slug=kiwi-kg_14091",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -3814,7 +3811,7 @@
     "pack": 200,
     "price": 2350,
     "url": "https://parma.am/en/product/product?slug=almonds-fatina-200g_28309",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3826,7 +3823,7 @@
     "pack": 200,
     "price": 1590,
     "url": "https://parma.am/en/product/product?slug=pumpkin-seeds-miki-200g_31220",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3838,7 +3835,7 @@
     "pack": 454,
     "price": 2500,
     "url": "https://parma.am/en/product/product?slug=tahin-alwadi-454g_42032",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3850,7 +3847,7 @@
     "pack": 150,
     "price": 950,
     "url": "https://parma.am/en/product/product?slug=raisins-semushka-black-uzbek-150g_28133",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3862,7 +3859,7 @@
     "pack": 200,
     "price": 1070,
     "url": "https://parma.am/en/product/product?slug=date-tiat-pitted-200g_21044",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3874,7 +3871,7 @@
     "pack": 360,
     "price": 1370,
     "url": "https://parma.am/en/product/product?slug=jam-beak-pick-apricot-360g_83898",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3886,7 +3883,7 @@
     "pack": 25,
     "price": 370,
     "url": "https://parma.am/en/product/product?slug=cinnamon-kotanyi-ground-25g_8136",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "expires": "2027-01-03"
   },
@@ -3899,7 +3896,7 @@
     "pack": 500,
     "price": 5590,
     "url": "https://parma.am/en/product/product?slug=olive-oil-colavita-500ml_74637",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3911,7 +3908,7 @@
     "pack": 400,
     "price": 1530,
     "url": "https://parma.am/en/product/product?slug=coconut-milk-chim-chim-17-400ml_80139",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3923,7 +3920,7 @@
     "pack": 150,
     "price": 2200,
     "url": "https://parma.am/en/product/product?slug=cheese-mevgal-greek-feta-150g_22238",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3935,7 +3932,7 @@
     "pack": 1000,
     "price": 8750,
     "url": "https://parma.am/en/product/product?slug=turkey-breast-kg_82782",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -3950,7 +3947,7 @@
     "pack": 1000,
     "price": 19590,
     "url": "https://parma.am/en/product/product?slug=fish-salmon-fillet-kg_51693",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -3965,7 +3962,7 @@
     "pack": 400,
     "price": 1030,
     "url": "https://parma.am/en/product/product?slug=beans-planeta-vitaminov-green-frozen-400g_93918",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3977,7 +3974,7 @@
     "pack": 250,
     "price": 1390,
     "url": "https://parma.am/en/product/product?slug=fruit-berry-mix-planeta-vitaminov-altai-frozen-250g_22501",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -3989,7 +3986,7 @@
     "pack": 1000,
     "price": 185,
     "url": "https://www.yerevan-city.am/shop/product-details/3394",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -4004,7 +4001,7 @@
     "pack": 375,
     "price": 990,
     "url": "https://parma.am/en/product/product?slug=rice-noodles-real-thai-375g_70483",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4016,7 +4013,7 @@
     "pack": 120,
     "price": 1620,
     "url": "https://parma.am/en/product/product?slug=hazelnuts-semushka-peeled-120g_28130",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4052,7 +4049,7 @@
     "pack": 180,
     "price": 1950,
     "url": "https://www.sas.am/en/catalog/vermishel_lapsha/916982/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 7020
   },
@@ -4065,9 +4062,9 @@
     "pack": 1000,
     "price": 2550,
     "url": "https://www.sas.am/en/catalog/kuritsa/645305/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 89000
+    "maxOrder": 77000
   },
   {
     "store": "sas",
@@ -4078,10 +4075,10 @@
     "pack": 500,
     "price": 185,
     "url": "https://www.sas.am/en/catalog/ovoshchi/604012/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 118530
+    "maxOrder": 100050
   },
   {
     "store": "sas",
@@ -4092,10 +4089,10 @@
     "pack": 500,
     "price": 1245,
     "url": "https://www.sas.am/en/catalog/ovoshchi/201656/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 58070
+    "maxOrder": 51010
   },
   {
     "store": "sas",
@@ -4106,10 +4103,10 @@
     "pack": 500,
     "price": 2945,
     "url": "https://www.sas.am/en/catalog/ovoshchi/94508/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 10760
+    "maxOrder": 9310
   },
   {
     "store": "sas",
@@ -4120,10 +4117,10 @@
     "pack": 160,
     "price": 3950,
     "url": "https://www.sas.am/en/catalog/bez_kostochek/917600/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 290,
-    "maxOrder": 4960
+    "maxOrder": 4480
   },
   {
     "store": "sas",
@@ -4134,10 +4131,10 @@
     "pack": 150,
     "price": 1990,
     "url": "https://www.sas.am/en/catalog/ogurtsy/917598/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 290,
-    "maxOrder": 2100
+    "maxOrder": 1800
   },
   {
     "store": "sas",
@@ -4148,7 +4145,7 @@
     "pack": 95,
     "price": 2590,
     "url": "https://www.sas.am/en/catalog/drugie_ovoschnye_konservy/917593/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 142,
     "maxOrder": 5890
@@ -4160,11 +4157,11 @@
     "title": "Какао-порошок «Россия», 100 г",
     "unit": "g",
     "pack": 100,
-    "price": 930,
+    "price": 1130,
     "url": "https://www.sas.am/en/catalog/kakao/59963/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 7900
+    "maxOrder": 7500
   },
   {
     "store": "parma",
@@ -4175,7 +4172,7 @@
     "pack": 100,
     "price": 790,
     "url": "https://parma.am/en/product/product?slug=kakao-kaffa-100g_95243",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4187,7 +4184,7 @@
     "pack": 250,
     "price": 1990,
     "url": "https://parma.am/en/product/product?slug=flakes-schar-corn-gluten-free-250g_68606",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4199,7 +4196,7 @@
     "pack": 500,
     "price": 420,
     "url": "https://www.yerevan-city.am/shop/product-details/11796",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4211,7 +4208,7 @@
     "pack": 1000,
     "price": 800,
     "url": "https://www.yerevan-city.am/shop/product-details/4106",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4223,7 +4220,7 @@
     "pack": 1800,
     "price": 1500,
     "url": "https://www.yerevan-city.am/shop/product-details/14355",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4235,7 +4232,7 @@
     "pack": 500,
     "price": 2290,
     "url": "https://www.yerevan-city.am/shop/product-details/172859",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4247,7 +4244,7 @@
     "pack": 220,
     "price": 610,
     "url": "https://www.yerevan-city.am/shop/product-details/9953",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 400,
     "labelVolume": 425
@@ -4261,7 +4258,7 @@
     "pack": 1000,
     "price": 250,
     "url": "https://www.yerevan-city.am/shop/product-details/1313",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4273,7 +4270,7 @@
     "pack": 1000,
     "price": 5790,
     "url": "https://www.yerevan-city.am/shop/product-details/47900",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 250,
@@ -4288,7 +4285,7 @@
     "pack": 1000,
     "price": 9990,
     "url": "https://www.yerevan-city.am/shop/product-details/18014",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 250,
@@ -4303,7 +4300,7 @@
     "pack": 380,
     "price": 350,
     "url": "https://www.yerevan-city.am/shop/product-details/26438",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4315,7 +4312,7 @@
     "pack": 820,
     "price": 890,
     "url": "https://www.yerevan-city.am/shop/product-details/166013",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4327,7 +4324,7 @@
     "pack": 1000,
     "price": 1950,
     "url": "https://www.yerevan-city.am/shop/product-details/17615",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -4342,7 +4339,7 @@
     "pack": 1000,
     "price": 1790,
     "url": "https://www.yerevan-city.am/shop/product-details/9024",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -4357,7 +4354,7 @@
     "pack": 100,
     "price": 990,
     "url": "https://www.yerevan-city.am/shop/product-details/16140",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4369,7 +4366,7 @@
     "pack": 100,
     "price": 850,
     "url": "https://www.yerevan-city.am/shop/product-details/78707",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4381,7 +4378,7 @@
     "pack": 500,
     "price": 2990,
     "url": "https://www.yerevan-city.am/shop/product-details/11483",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4393,7 +4390,7 @@
     "pack": 350,
     "price": 2050,
     "url": "https://www.yerevan-city.am/shop/product-details/197245",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4405,7 +4402,7 @@
     "pack": 710,
     "price": 990,
     "url": "https://www.yerevan-city.am/shop/product-details/194882",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4417,7 +4414,7 @@
     "pack": 750,
     "price": 790,
     "url": "https://www.yerevan-city.am/shop/product-details/87793",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4429,7 +4426,7 @@
     "pack": 400,
     "price": 580,
     "url": "https://parma.am/en/product/product?slug=oat-flakes-mistral-traditional-400g_12930",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4441,7 +4438,7 @@
     "pack": 400,
     "price": 580,
     "url": "https://parma.am/en/product/product?slug=oat-flakes-mistral-400g_12931",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4453,7 +4450,7 @@
     "pack": 1000,
     "price": 4690,
     "url": "https://parma.am/en/product/product?slug=lemon-kg_14402",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -4468,7 +4465,7 @@
     "pack": 1000,
     "price": 2100,
     "url": "https://parma.am/en/product/product?slug=lemon-local-kg_15872",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -4483,7 +4480,7 @@
     "pack": 1000,
     "price": 3640,
     "url": "https://parma.am/en/product/product?slug=mushrooms-champignon-kg-sh_86061",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -4498,7 +4495,7 @@
     "pack": 670,
     "price": 770,
     "url": "https://parma.am/en/product/product?slug=peeled-tomatoes-artfood-in-their-own-juice-670g_79569",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4510,7 +4507,7 @@
     "pack": 350,
     "price": 2150,
     "url": "https://parma.am/en/product/product?slug=honey-meghu-natural-350g_91708",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4522,7 +4519,7 @@
     "pack": 500,
     "price": 3350,
     "url": "https://parma.am/en/product/product?slug=dried-black-prunes-500g_17273",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4534,7 +4531,7 @@
     "pack": 400,
     "price": 2600,
     "url": "https://parma.am/en/product/product?slug=dried-prunes-agra-400g_47185",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4546,7 +4543,7 @@
     "pack": 220,
     "price": 550,
     "url": "https://parma.am/en/product/product?slug=white-beans-bonduelle-400g_3242",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 400
   },
@@ -4559,7 +4556,7 @@
     "pack": 280,
     "price": 730,
     "url": "https://parma.am/en/product/product?slug=corn-bonduelle-young-340g_99241",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 340
   },
@@ -4572,7 +4569,7 @@
     "pack": 1000,
     "price": 3090,
     "url": "https://parma.am/en/product/product?slug=ground-beef-kg-sh_84650",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -4587,7 +4584,7 @@
     "pack": 1000,
     "price": 35500,
     "url": "https://parma.am/en/product/product?slug=beef-steak-%60primebeef-ribeye-choice%60-kg_94744",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -4602,10 +4599,10 @@
     "pack": 500,
     "price": 2145,
     "url": "https://www.sas.am/en/catalog/ovoshchi/38015/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 33360
+    "maxOrder": 34730
   },
   {
     "store": "sas",
@@ -4616,7 +4613,7 @@
     "pack": 500,
     "price": 1165,
     "url": "https://www.sas.am/en/catalog/zelen/81715/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "maxOrder": 1370
@@ -4630,9 +4627,9 @@
     "pack": 400,
     "price": 1590,
     "url": "https://www.sas.am/en/catalog/frukty_ovoshchi_yagody/4830/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 67600
+    "maxOrder": 67200
   },
   {
     "store": "sas",
@@ -4643,9 +4640,9 @@
     "pack": 454,
     "price": 2690,
     "url": "https://www.sas.am/en/catalog/spicess/15403/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 28602
+    "maxOrder": 27240
   },
   {
     "store": "sas",
@@ -4656,7 +4653,7 @@
     "pack": 227,
     "price": 1950,
     "url": "https://www.sas.am/en/catalog/spicess/791610/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 12031
   },
@@ -4667,9 +4664,9 @@
     "title": "Курага Gourmet Lab, 200 г",
     "unit": "g",
     "pack": 200,
-    "price": 1490,
+    "price": 1670,
     "url": "https://www.sas.am/en/catalog/driedfruitsraisin/597404/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 8600
   },
@@ -4682,9 +4679,9 @@
     "pack": 200,
     "price": 1570,
     "url": "https://www.sas.am/en/catalog/driedfruitsraisin/449511/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 7800
+    "maxOrder": 7600
   },
   {
     "store": "sas",
@@ -4695,9 +4692,9 @@
     "pack": 200,
     "price": 1950,
     "url": "https://www.sas.am/en/catalog/semechki/159245/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 9400
+    "maxOrder": 9200
   },
   {
     "store": "carrefour",
@@ -4832,7 +4829,7 @@
     "pack": 1,
     "price": 255,
     "url": "https://www.yerevan-city.am/shop/product-details/12660",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4844,7 +4841,7 @@
     "pack": 1,
     "price": 760,
     "url": "https://parma.am/en/product/product?slug=dill_14018",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4856,9 +4853,9 @@
     "pack": 1,
     "price": 690,
     "url": "https://www.sas.am/en/catalog/zelen/48812/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 69
+    "maxOrder": 46
   },
   {
     "store": "carrefour",
@@ -4881,7 +4878,7 @@
     "pack": 1,
     "price": 390,
     "url": "https://www.yerevan-city.am/shop/product-details/12543",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4893,7 +4890,7 @@
     "pack": 1,
     "price": 1700,
     "url": "https://parma.am/en/product/product?slug=onion-green_13995",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4905,9 +4902,9 @@
     "pack": 1,
     "price": 1450,
     "url": "https://www.sas.am/en/catalog/zelen/94496/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 161
+    "maxOrder": 136
   },
   {
     "store": "carrefour",
@@ -4930,7 +4927,7 @@
     "pack": 1,
     "price": 320,
     "url": "https://www.yerevan-city.am/shop/product-details/18590",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4942,7 +4939,7 @@
     "pack": 1,
     "price": 1040,
     "url": "https://parma.am/en/product/product?slug=lettuce-leaves_14357",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4954,9 +4951,9 @@
     "pack": 1,
     "price": 560,
     "url": "https://www.sas.am/en/catalog/zelen/48684/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 171
+    "maxOrder": 185
   },
   {
     "store": "carrefour",
@@ -4979,7 +4976,7 @@
     "pack": 1,
     "price": 190,
     "url": "https://www.yerevan-city.am/shop/product-details/12413",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -4991,7 +4988,7 @@
     "pack": 1,
     "price": 380,
     "url": "https://parma.am/en/product/product?slug=mint_13980",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5003,9 +5000,9 @@
     "pack": 1,
     "price": 520,
     "url": "https://www.sas.am/en/catalog/zelen/48703/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 66
+    "maxOrder": 62
   },
   {
     "store": "carrefour",
@@ -5028,7 +5025,7 @@
     "pack": 1,
     "price": 320,
     "url": "https://www.yerevan-city.am/shop/product-details/12567",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5040,7 +5037,7 @@
     "pack": 1,
     "price": 760,
     "url": "https://parma.am/en/product/product?slug=mixed-greens_14325",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5052,9 +5049,9 @@
     "pack": 1,
     "price": 690,
     "url": "https://www.sas.am/en/catalog/zelen/48731/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 209
+    "maxOrder": 211
   },
   {
     "store": "carrefour",
@@ -5077,7 +5074,7 @@
     "pack": 1,
     "price": 275,
     "url": "https://www.yerevan-city.am/shop/product-details/12634",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5089,7 +5086,7 @@
     "pack": 1,
     "price": 620,
     "url": "https://parma.am/en/product/product?slug=parsley_14359",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5101,9 +5098,9 @@
     "pack": 1,
     "price": 690,
     "url": "https://www.sas.am/en/catalog/zelen/48720/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 137
+    "maxOrder": 147
   },
   {
     "store": "carrefour",
@@ -5126,7 +5123,7 @@
     "pack": 1,
     "price": 320,
     "url": "https://www.yerevan-city.am/shop/product-details/12665",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5138,7 +5135,7 @@
     "pack": 1,
     "price": 840,
     "url": "https://parma.am/en/product/product?slug=coriander_14343",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5150,9 +5147,9 @@
     "pack": 1,
     "price": 890,
     "url": "https://www.sas.am/en/catalog/zelen/48648/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 188
+    "maxOrder": 219
   },
   {
     "store": "carrefour",
@@ -5175,7 +5172,7 @@
     "pack": 1,
     "price": 545,
     "url": "https://www.yerevan-city.am/shop/product-details/69659",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5187,7 +5184,7 @@
     "pack": 1,
     "price": 920,
     "url": "https://parma.am/en/product/product?slug=aucado_13971",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5199,9 +5196,9 @@
     "pack": 1,
     "price": 990,
     "url": "https://www.sas.am/en/catalog/ekzotika/549314/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 15
+    "maxOrder": 17
   },
   {
     "store": "carrefour",
@@ -5224,10 +5221,10 @@
     "pack": 500,
     "price": 1195,
     "url": "https://www.sas.am/en/catalog/ovoshchi/58677/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 39490
+    "maxOrder": 37030
   },
   {
     "store": "carrefour",
@@ -5290,12 +5287,12 @@
     "title": "Фасоль белая Bonduelle «Классическая», 400 г",
     "unit": "g",
     "pack": 220,
-    "price": 590,
+    "price": 720,
     "url": "https://www.sas.am/en/catalog/goroshek/193034/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 400,
-    "maxOrder": 48620
+    "maxOrder": 47740
   },
   {
     "store": "sas",
@@ -5304,12 +5301,12 @@
     "title": "Фасоль красная Bonduelle «Классическая», 400 г",
     "unit": "g",
     "pack": 220,
-    "price": 690,
+    "price": 850,
     "url": "https://www.sas.am/en/catalog/goroshek/193109/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 400,
-    "maxOrder": 40040
+    "maxOrder": 38500
   },
   {
     "store": "sas",
@@ -5320,7 +5317,7 @@
     "pack": 400,
     "price": 1790,
     "url": "https://www.sas.am/en/catalog/moloko/2768/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 12000
   },
@@ -5333,7 +5330,7 @@
     "pack": 400,
     "price": 1670,
     "url": "https://www.sas.am/en/catalog/moloko/2770/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 26800
   },
@@ -5346,9 +5343,9 @@
     "pack": 700,
     "price": 850,
     "url": "https://www.sas.am/en/catalog/drugie/132464/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 35700
+    "maxOrder": 35000
   },
   {
     "store": "sas",
@@ -5359,7 +5356,7 @@
     "pack": 250,
     "price": 2790,
     "url": "https://www.sas.am/en/catalog/drugie/915182/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 9500
   },
@@ -5372,7 +5369,7 @@
     "pack": 120,
     "price": 590,
     "url": "https://www.yerevan-city.am/shop/product-details/5385",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 300
   },
@@ -5385,7 +5382,7 @@
     "pack": 120,
     "price": 590,
     "url": "https://www.yerevan-city.am/shop/product-details/72780",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "labelPack": 300
   },
@@ -5398,7 +5395,7 @@
     "pack": 260,
     "price": 340,
     "url": "https://www.yerevan-city.am/shop/product-details/2407",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5410,7 +5407,7 @@
     "pack": 270,
     "price": 510,
     "url": "https://www.yerevan-city.am/shop/product-details/8316",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5422,7 +5419,7 @@
     "pack": 580,
     "price": 795,
     "url": "https://www.yerevan-city.am/shop/product-details/2848",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5434,7 +5431,7 @@
     "pack": 400,
     "price": 1430,
     "url": "https://www.yerevan-city.am/shop/product-details/3836",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5446,7 +5443,7 @@
     "pack": 400,
     "price": 1570,
     "url": "https://www.yerevan-city.am/shop/product-details/3840",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": false
   },
   {
@@ -5458,7 +5455,7 @@
     "pack": 130,
     "price": 520,
     "url": "https://parma.am/en/product/product?slug=yoghurt-epica-natural-6-130g_72859",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5470,7 +5467,7 @@
     "pack": 250,
     "price": 1890,
     "url": "https://parma.am/en/product/product?slug=cheese-joya-tofu-organic-250g_870",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5482,7 +5479,7 @@
     "pack": 1000,
     "price": 1950,
     "url": "https://parma.am/en/product/product?slug=mandarin-greek-kg-sh_85059",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 100,
@@ -5497,7 +5494,7 @@
     "pack": 1000,
     "price": 1300,
     "url": "https://parma.am/en/product/product?slug=mandarin-morocco-kg-sh_85062",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 400,
@@ -5512,7 +5509,7 @@
     "pack": 1000,
     "price": 1050,
     "url": "https://parma.am/en/product/product?slug=mandarin-pakistan-kg_14368",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -5527,7 +5524,7 @@
     "pack": 500,
     "price": 310,
     "url": "https://www.yerevan-city.am/shop/product-details/175205",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5539,7 +5536,7 @@
     "pack": 400,
     "price": 530,
     "url": "https://www.yerevan-city.am/shop/product-details/155179",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5551,7 +5548,7 @@
     "pack": 800,
     "price": 1390,
     "url": "https://www.yerevan-city.am/shop/product-details/177692",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5563,7 +5560,7 @@
     "pack": 450,
     "price": 850,
     "url": "https://www.yerevan-city.am/shop/product-details/11909",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5575,7 +5572,7 @@
     "pack": 1000,
     "price": 1490,
     "url": "https://www.yerevan-city.am/shop/product-details/89407",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -5590,10 +5587,10 @@
     "pack": 500,
     "price": 1815,
     "url": "https://www.sas.am/en/catalog/ovoshchi/142559/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 277700
+    "maxOrder": 227390
   },
   {
     "store": "sas",
@@ -5604,7 +5601,7 @@
     "pack": 800,
     "price": 1590,
     "url": "https://www.sas.am/en/catalog/fasol_chechevitsa/779715/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 32000
   },
@@ -5617,7 +5614,7 @@
     "pack": 600,
     "price": 760,
     "url": "https://www.sas.am/en/catalog/blgur_krupa_pshenichnaya/968913/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 4800
   },
@@ -5939,7 +5936,7 @@
     "pack": 1000,
     "price": 235,
     "url": "https://yerevan-city.am/shop/product-details/70551",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1300,
@@ -5954,7 +5951,7 @@
     "pack": 10,
     "price": 850,
     "url": "https://www.yerevan-city.am/shop/product-details/17993",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5966,7 +5963,7 @@
     "pack": 15,
     "price": 1320,
     "url": "https://www.yerevan-city.am/shop/product-details/3231",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5978,7 +5975,7 @@
     "pack": 10,
     "price": 910,
     "url": "https://www.yerevan-city.am/shop/product-details/173052",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -5990,7 +5987,7 @@
     "pack": 6,
     "price": 540,
     "url": "https://www.yerevan-city.am/shop/product-details/173051",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6002,7 +5999,7 @@
     "pack": 10,
     "price": 880,
     "url": "https://www.yerevan-city.am/shop/product-details/15622",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6014,7 +6011,7 @@
     "pack": 6,
     "price": 530,
     "url": "https://www.yerevan-city.am/shop/product-details/16196",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6026,7 +6023,7 @@
     "pack": 1000,
     "price": 1290,
     "url": "https://www.yerevan-city.am/shop/product-details/8894",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -6041,7 +6038,7 @@
     "pack": 1000,
     "price": 1390,
     "url": "https://www.yerevan-city.am/shop/product-details/79099",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -6056,7 +6053,7 @@
     "pack": 450,
     "price": 1350,
     "url": "https://www.sas.am/en/catalog/fasol_chechevitsa/201987/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 43650
   },
@@ -6069,7 +6066,7 @@
     "pack": 500,
     "price": 1520,
     "url": "https://www.sas.am/en/catalog/fasol_chechevitsa/4712/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 24000
   },
@@ -6082,7 +6079,7 @@
     "pack": 350,
     "price": 1760,
     "url": "https://www.sas.am/en/catalog/fasol_chechevitsa/201967/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 9800
   },
@@ -6095,9 +6092,9 @@
     "pack": 10,
     "price": 2420,
     "url": "https://www.sas.am/en/catalog/yaytso/924901/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 1490
+    "maxOrder": 1330
   },
   {
     "store": "sas",
@@ -6108,9 +6105,9 @@
     "pack": 6,
     "price": 1450,
     "url": "https://www.sas.am/en/catalog/yaytso/924902/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 378
+    "maxOrder": 336
   },
   {
     "store": "sas",
@@ -6121,9 +6118,9 @@
     "pack": 10,
     "price": 990,
     "url": "https://www.sas.am/en/catalog/yaytso/209263/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
-    "maxOrder": 200
+    "maxOrder": 440
   },
   {
     "store": "sas",
@@ -6134,7 +6131,7 @@
     "pack": 6,
     "price": 630,
     "url": "https://www.sas.am/en/catalog/yaytso/841763/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "maxOrder": 36
   },
@@ -6147,7 +6144,7 @@
     "pack": 1000,
     "price": 3120,
     "url": "https://parma.am/en/product/product?slug=ginger-kg-sh_85039",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 250,
@@ -6162,7 +6159,7 @@
     "pack": 200,
     "price": 650,
     "url": "https://parma.am/en/product/product?slug=sesame-spice-er-ma-white-200g_64750",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6174,7 +6171,7 @@
     "pack": 50,
     "price": 290,
     "url": "https://parma.am/en/product/product?slug=sesame-voske-jraghats-50g_21632",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6186,7 +6183,7 @@
     "pack": 15,
     "price": 180,
     "url": "https://parma.am/en/product/product?slug=sesame-zolotoe-testo-15g_7586",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6198,7 +6195,7 @@
     "pack": 10,
     "price": 170,
     "url": "https://parma.am/en/product/product?slug=sesame-aromat-vostoka-10g_24864",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6210,7 +6207,7 @@
     "pack": 800,
     "price": 1530,
     "url": "https://parma.am/en/product/product?slug=lentil-sanni-red-800g_21974",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6222,7 +6219,7 @@
     "pack": 450,
     "price": 1290,
     "url": "https://parma.am/en/product/product?slug=lentil-mistral-red-450g_13185",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6234,7 +6231,7 @@
     "pack": 350,
     "price": 1630,
     "url": "https://parma.am/en/product/product?slug=lentil-braulli-red-broken-350g_89708",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true
   },
   {
@@ -6246,7 +6243,7 @@
     "pack": 1000,
     "price": 2730,
     "url": "https://parma.am/en/product/product?slug=tomato-aramus-kg-sh_11328",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -6261,7 +6258,7 @@
     "pack": 1000,
     "price": 10720,
     "url": "https://parma.am/en/product/product?slug=tomato-large_13838",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -6276,7 +6273,7 @@
     "pack": 1000,
     "price": 1300,
     "url": "https://parma.am/en/product/product?slug=tomato-large-kg-sh_85051",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 400,
@@ -6355,7 +6352,7 @@
     "pack": 1000,
     "price": 7990,
     "url": "https://www.yerevan-city.am/shop/product-details/195168",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -6408,7 +6405,7 @@
     "pack": 1000,
     "price": 1790,
     "url": "https://yerevan-city.am/shop/product-details/68525",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -6646,10 +6643,10 @@
     "pack": 200,
     "price": 1850,
     "url": "https://www.sas.am/en/catalog/driedfruitsraisin/7894/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
-    "maxOrder": 15400
+    "maxOrder": 15200
   },
   {
     "store": "sas",
@@ -6660,10 +6657,10 @@
     "pack": 200,
     "price": 2390,
     "url": "https://www.sas.am/en/catalog/driedfruitsraisin/178123/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
-    "maxOrder": 12600
+    "maxOrder": 12800
   },
   {
     "store": "sas",
@@ -6674,7 +6671,7 @@
     "pack": 300,
     "price": 3290,
     "url": "https://www.sas.am/en/catalog/importnyy_syr/944961/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "maxOrder": 9600
@@ -6688,7 +6685,7 @@
     "pack": 1000,
     "price": 20950,
     "url": "https://www.sas.am/en/catalog/govyadina_svizaja/770536/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "maxOrder": 13390
@@ -6702,7 +6699,7 @@
     "pack": 500,
     "price": 1120,
     "url": "https://parma.am/en/product/product?slug=beans-maranik-red-500g_7530",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6715,7 +6712,7 @@
     "pack": 450,
     "price": 640,
     "url": "https://parma.am/en/product/product?slug=red-beans-barekendan-450g_7501",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6728,7 +6725,7 @@
     "pack": 400,
     "price": 1250,
     "url": "https://parma.am/en/product/product?slug=broccoli-%60planeta-vitaminov%60-frozen-400g_95567",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6741,7 +6738,7 @@
     "pack": 550,
     "price": 590,
     "url": "https://parma.am/en/product/product?slug=tomato-paste-apg-550g_69295",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6754,7 +6751,7 @@
     "pack": 1000,
     "price": 1090,
     "url": "https://www.yerevan-city.am/shop/product-details/25909",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -6769,7 +6766,7 @@
     "pack": 1000,
     "price": 1490,
     "url": "https://www.yerevan-city.am/shop/product-details/76862",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -6784,7 +6781,7 @@
     "pack": 1000,
     "price": 1190,
     "url": "https://www.yerevan-city.am/shop/product-details/26063",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -6799,7 +6796,7 @@
     "pack": 900,
     "price": 860,
     "url": "https://www.yerevan-city.am/shop/product-details/54832",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6812,7 +6809,7 @@
     "pack": 500,
     "price": 1060,
     "url": "https://www.yerevan-city.am/shop/product-details/8271",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6825,7 +6822,7 @@
     "pack": 700,
     "price": 720,
     "url": "https://www.yerevan-city.am/shop/product-details/13957",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6838,7 +6835,7 @@
     "pack": 350,
     "price": 1360,
     "url": "https://www.yerevan-city.am/shop/product-details/2858",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6851,7 +6848,7 @@
     "pack": 340,
     "price": 1990,
     "url": "https://www.yerevan-city.am/shop/product-details/95879",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6864,7 +6861,7 @@
     "pack": 1000,
     "price": 1630,
     "url": "https://www.yerevan-city.am/shop/product-details/4813",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 100,
@@ -6879,7 +6876,7 @@
     "pack": 1000,
     "price": 4990,
     "url": "https://www.yerevan-city.am/shop/product-details/13434",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 200,
@@ -6894,7 +6891,7 @@
     "pack": 500,
     "price": 4320,
     "url": "https://www.yerevan-city.am/shop/product-details/2519",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6907,7 +6904,7 @@
     "pack": 1000,
     "price": 990,
     "url": "https://www.yerevan-city.am/shop/product-details/162043",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6920,7 +6917,7 @@
     "pack": 500,
     "price": 1030,
     "url": "https://www.yerevan-city.am/shop/product-details/16170",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -6933,7 +6930,7 @@
     "pack": 1000,
     "price": 11990,
     "url": "https://www.yerevan-city.am/shop/product-details/105941",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -7065,7 +7062,7 @@
     "pack": 900,
     "price": 990,
     "url": "https://www.sas.am/en/catalog/drugie/146431/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "maxOrder": 48600
@@ -7079,7 +7076,7 @@
     "pack": 800,
     "price": 870,
     "url": "https://www.sas.am/en/catalog/drugie/146430/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "maxOrder": 53600
@@ -7093,7 +7090,7 @@
     "pack": 300,
     "price": 890,
     "url": "https://www.yerevan-city.am/shop/product-details/2764",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7106,7 +7103,7 @@
     "pack": 1000,
     "price": 3990,
     "url": "https://www.yerevan-city.am/shop/product-details/109427",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -7121,7 +7118,7 @@
     "pack": 170,
     "price": 810,
     "url": "https://parma.am/en/product/product?slug=cottage-cheese-yeremyan-products-12-170g_92465",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7134,7 +7131,7 @@
     "pack": 160,
     "price": 760,
     "url": "https://parma.am/en/product/product?slug=cottage-cheese-milkin-9-160g_19568",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7222,10 +7219,10 @@
     "pack": 500,
     "price": 1245,
     "url": "https://www.sas.am/en/catalog/ovoshchi/18947/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 131450
+    "maxOrder": 114010
   },
   {
     "store": "parma",
@@ -7236,7 +7233,7 @@
     "pack": 500,
     "price": 1750,
     "url": "https://parma.am/en/product/product?slug=chickpeas-maranik-500g_7543",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7249,7 +7246,7 @@
     "pack": 1000,
     "price": 6890,
     "url": "https://parma.am/en/product/product?slug=dried-apricot-kg_62374",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 100,
@@ -7341,10 +7338,10 @@
     "pack": 350,
     "price": 450,
     "url": "https://www.sas.am/en/catalog/khlebtsy/917589/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
-    "maxOrder": 30800
+    "maxOrder": 20650
   },
   {
     "store": "city",
@@ -7355,7 +7352,7 @@
     "pack": 500,
     "price": 1190,
     "url": "https://www.yerevan-city.am/shop/product-details/8258",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7368,7 +7365,7 @@
     "pack": 1000,
     "price": 4990,
     "url": "https://www.yerevan-city.am/shop/product-details/52211",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -7383,7 +7380,7 @@
     "pack": 1000,
     "price": 4990,
     "url": "https://www.yerevan-city.am/shop/product-details/30020",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 300,
@@ -7398,7 +7395,7 @@
     "pack": 400,
     "price": 830,
     "url": "https://www.yerevan-city.am/shop/product-details/79465",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7411,7 +7408,7 @@
     "pack": 200,
     "price": 610,
     "url": "https://www.yerevan-city.am/shop/product-details/4146",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7424,7 +7421,7 @@
     "pack": 400,
     "price": 1110,
     "url": "https://www.yerevan-city.am/shop/product-details/5301",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7437,7 +7434,7 @@
     "pack": 1000,
     "price": 4290,
     "url": "https://www.yerevan-city.am/shop/product-details/171886",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7492,10 +7489,10 @@
     "pack": 500,
     "price": 1320,
     "url": "https://www.sas.am/en/catalog/ekzotika/526980/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 52040
+    "maxOrder": 14190
   },
   {
     "store": "sas",
@@ -7506,10 +7503,10 @@
     "pack": 1000,
     "price": 3850,
     "url": "https://www.sas.am/en/catalog/ekzotika/500311/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 498680
+    "maxOrder": 431340
   },
   {
     "store": "sas",
@@ -7520,7 +7517,7 @@
     "pack": 168,
     "price": 1390,
     "url": "https://www.sas.am/en/catalog/v_masle/76641/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "labelPack": 240,
@@ -7535,7 +7532,7 @@
     "pack": 112,
     "price": 1950,
     "url": "https://www.sas.am/en/catalog/druie_rybnye_konservy/6230/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "labelPack": 160,
@@ -7550,10 +7547,10 @@
     "pack": 100,
     "price": 680,
     "url": "https://www.sas.am/en/catalog/fillet/158791/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 75550
+    "maxOrder": 59720
   },
   {
     "store": "parma",
@@ -7564,7 +7561,7 @@
     "pack": 1000,
     "price": 1690,
     "url": "https://parma.am/en/product/product?slug=eggplant-kg-sh_85114",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 250,
@@ -7579,7 +7576,7 @@
     "pack": 500,
     "price": 810,
     "url": "https://parma.am/en/product/product?slug=pasta-divella-vermicellini-%E2%84%96-10-500g_3713",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "expires": "2027-01-07",
     "weight": false
@@ -7593,7 +7590,7 @@
     "pack": 120,
     "price": 780,
     "url": "https://parma.am/en/product/product?slug=olives-bonduelle-green-pitted-300g_84379",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "labelPack": 300
@@ -7607,7 +7604,7 @@
     "pack": 150,
     "price": 2250,
     "url": "https://parma.am/en/product/product?slug=sauce-kikkoman-soy-150ml_58164",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7620,7 +7617,7 @@
     "pack": 168,
     "price": 1490,
     "url": "https://parma.am/en/product/product?slug=canned-sardine-riga-gold-with-oil-opener-240g_15682",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "labelPack": 240
@@ -7634,7 +7631,7 @@
     "pack": 112,
     "price": 1830,
     "url": "https://parma.am/en/product/product?slug=canned-tuna-rio-mare-in-brine-160g_2389",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "labelPack": 160
@@ -7648,7 +7645,7 @@
     "pack": 1000,
     "price": 4800,
     "url": "https://parma.am/en/product/product?slug=pork-fillet-kg_82760",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -7663,7 +7660,7 @@
     "pack": 1000,
     "price": 4490,
     "url": "https://parma.am/en/product/product?slug=pork-fillet-kg-sh_84668",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -7678,7 +7675,7 @@
     "pack": 500,
     "price": 5370,
     "url": "https://parma.am/en/product/product?slug=mollusk-vici-royal-500g_27841",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7691,7 +7688,7 @@
     "pack": 200,
     "price": 7850,
     "url": "https://parma.am/en/product/product?slug=shrimp-agama-royal-cleaned-200g_22020",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7704,7 +7701,7 @@
     "pack": 1000,
     "price": 9550,
     "url": "https://parma.am/en/product/product?slug=shrimp-vici-royal-cleaned-1kg_79938",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7717,7 +7714,7 @@
     "pack": 400,
     "price": 590,
     "url": "https://www.yerevan-city.am/shop/product-details/6441",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7730,7 +7727,7 @@
     "pack": 240,
     "price": 490,
     "url": "https://www.yerevan-city.am/shop/product-details/172879",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "labelPack": 400
@@ -7744,7 +7741,7 @@
     "pack": 1000,
     "price": 590,
     "url": "https://www.yerevan-city.am/shop/product-details/178313",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7757,7 +7754,7 @@
     "pack": 500,
     "price": 310,
     "url": "https://www.yerevan-city.am/shop/product-details/193306",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7770,7 +7767,7 @@
     "pack": 168,
     "price": 1220,
     "url": "https://www.yerevan-city.am/shop/product-details/7182",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "labelPack": 240
@@ -7784,7 +7781,7 @@
     "pack": 500,
     "price": 590,
     "url": "https://www.yerevan-city.am/shop/product-details/76768",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7797,7 +7794,7 @@
     "pack": 2500,
     "price": 4075,
     "url": "https://www.yerevan-city.am/shop/product-details/114082",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -7810,7 +7807,7 @@
     "pack": 280,
     "price": 790,
     "url": "https://www.yerevan-city.am/shop/product-details/99359",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "labelPack": 340,
@@ -7839,10 +7836,10 @@
     "pack": 1000,
     "price": 1590,
     "url": "https://www.sas.am/en/catalog/ekzotika/17714/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 223960
+    "maxOrder": 241980
   },
   {
     "store": "sas",
@@ -7853,10 +7850,10 @@
     "pack": 500,
     "price": 815,
     "url": "https://www.sas.am/en/catalog/ekzotika/17704/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 249430
+    "maxOrder": 236730
   },
   {
     "store": "sas",
@@ -7867,10 +7864,10 @@
     "pack": 100,
     "price": 549,
     "url": "https://www.sas.am/en/catalog/driedfruitsraisin/58250/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 117760
+    "maxOrder": 111310
   },
   {
     "store": "sas",
@@ -7881,10 +7878,10 @@
     "pack": 100,
     "price": 479,
     "url": "https://www.sas.am/en/catalog/driedfruitsraisin/58280/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 5060
+    "maxOrder": 4760
   },
   {
     "store": "sas",
@@ -7895,7 +7892,7 @@
     "pack": 150,
     "price": 950,
     "url": "https://www.sas.am/en/catalog/driedfruitsraisin/511403/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "maxOrder": 8250
@@ -7909,10 +7906,10 @@
     "pack": 100,
     "price": 314,
     "url": "https://www.sas.am/en/catalog/driedfruitsraisin/6900/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
-    "maxOrder": 23610
+    "maxOrder": 23420
   },
   {
     "store": "sas",
@@ -7923,10 +7920,10 @@
     "pack": 200,
     "price": 2190,
     "url": "https://www.sas.am/en/catalog/orekhi/734704/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
-    "maxOrder": 14400
+    "maxOrder": 14200
   },
   {
     "store": "sas",
@@ -7937,10 +7934,10 @@
     "pack": 340,
     "price": 2990,
     "url": "https://www.sas.am/en/catalog/krem/975318/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
-    "maxOrder": 17000
+    "maxOrder": 16660
   },
   {
     "store": "sas",
@@ -7951,10 +7948,10 @@
     "pack": 340,
     "price": 2990,
     "url": "https://www.sas.am/en/catalog/krem/975317/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
-    "maxOrder": 17680
+    "maxOrder": 17340
   },
   {
     "store": "sas",
@@ -7965,10 +7962,10 @@
     "pack": 510,
     "price": 3290,
     "url": "https://www.sas.am/en/catalog/krem/921708/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
-    "maxOrder": 12240
+    "maxOrder": 11730
   },
   {
     "store": "sas",
@@ -7979,7 +7976,7 @@
     "pack": 510,
     "price": 3290,
     "url": "https://www.sas.am/en/catalog/krem/921704/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "maxOrder": 4080
@@ -7993,7 +7990,7 @@
     "pack": 462,
     "price": 3990,
     "url": "https://www.sas.am/en/catalog/krem/130707/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false,
     "maxOrder": 4158
@@ -8022,7 +8019,7 @@
     "pack": 1000,
     "price": 495,
     "url": "https://www.yerevan-city.am/shop/product-details/67845",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 1000,
@@ -8037,7 +8034,7 @@
     "pack": 1000,
     "price": 375,
     "url": "https://www.yerevan-city.am/shop/product-details/70553",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 700,
@@ -8052,7 +8049,7 @@
     "pack": 1000,
     "price": 480,
     "url": "https://www.yerevan-city.am/shop/product-details/64911",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": false
   },
@@ -8065,7 +8062,7 @@
     "pack": 1000,
     "price": 795,
     "url": "https://www.yerevan-city.am/shop/product-details/15421",
-    "observed": "2026-12-31",
+    "observed": "2027-01-01",
     "available": true,
     "weight": true,
     "minWeight": 600,
