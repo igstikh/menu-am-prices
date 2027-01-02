@@ -26,12 +26,12 @@
     "price": 230,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/beets_kg/155963/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 300,
     "weightStep": 300,
-    "maxOrder": 109200
+    "maxOrder": 106800
   },
   {
     "store": "kaiser",
@@ -43,7 +43,7 @@
     "price": 250,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/buckwheat_kanach_ferma_400g/154622/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "maxOrder": 9200
   },
@@ -57,12 +57,12 @@
     "price": 190,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/cabbage_kg/156153/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 2000,
     "weightStep": 500,
-    "maxOrder": 342000
+    "maxOrder": 306000
   },
   {
     "store": "kaiser",
@@ -74,12 +74,12 @@
     "price": 290,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/carrot_kg/156072/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 200,
     "weightStep": 200,
-    "maxOrder": 88600
+    "maxOrder": 79000
   },
   {
     "store": "kaiser",
@@ -91,7 +91,7 @@
     "price": 1130,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/cucumbers_kotayk_kg/181261/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 500,
@@ -108,7 +108,7 @@
     "price": 510,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/dzavar_aghorig_800g/204954/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "maxOrder": 15200
   },
@@ -122,9 +122,9 @@
     "price": 1760,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/ashtarak_voskehat_eggs_size_01,_20_pieces/208036/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
-    "maxOrder": 380
+    "maxOrder": 100
   },
   {
     "store": "kaiser",
@@ -136,12 +136,12 @@
     "price": 1380,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/garlic_kg/157683/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 100,
     "weightStep": 100,
-    "maxOrder": 5500
+    "maxOrder": 4600
   },
   {
     "store": "kaiser",
@@ -153,7 +153,7 @@
     "price": 1590,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/lentil_yarmarka_red_700g_________________/157256/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "maxOrder": 8400
   },
@@ -167,9 +167,9 @@
     "price": 120,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/milk_sahar_san_3.2-_125ml/204180/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
-    "maxOrder": 4625
+    "maxOrder": 4375
   },
   {
     "store": "kaiser",
@@ -181,7 +181,7 @@
     "price": 660,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/bonfesto_mozzarella_cheese_120g/207274/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "maxOrder": 360
   },
@@ -195,12 +195,12 @@
     "price": 2130,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/mushroom_shampinion_kg/155999/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 100,
     "weightStep": 100,
-    "maxOrder": 2200
+    "maxOrder": 1800
   },
   {
     "store": "kaiser",
@@ -212,7 +212,7 @@
     "price": 720,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/_oatmeal_yarmarka_600g/155678/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "maxOrder": 13200
   },
@@ -226,12 +226,12 @@
     "price": 350,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/red_onion_kg/156013/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 500,
     "weightStep": 100,
-    "maxOrder": 20800
+    "maxOrder": 16100
   },
   {
     "store": "kaiser",
@@ -243,7 +243,7 @@
     "price": 690,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/spaghetti_pasta_de_luca_no3_500g/207824/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "maxOrder": 10000
   },
@@ -257,7 +257,7 @@
     "price": 1690,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/pear_usa_kg/156008/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": false,
     "weight": true,
     "minWeight": 500,
@@ -274,7 +274,7 @@
     "price": 680,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/potatoes_kg/156052/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 1500,
@@ -291,12 +291,12 @@
     "price": 230,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/pumpkin_kg/155998/",
-    "observed": "2026-12-30",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 1000,
     "weightStep": 500,
-    "maxOrder": 22000
+    "maxOrder": 73000
   },
   {
     "store": "kaiser",
@@ -308,9 +308,9 @@
     "price": 1210,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/rice_round_goodwill_800g/121095/",
-    "observed": "2026-12-30",
+    "observed": "2027-01-02",
     "available": true,
-    "maxOrder": 12000
+    "maxOrder": 11200
   },
   {
     "store": "kaiser",
@@ -322,9 +322,9 @@
     "price": 580,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/rice__aghorig__800g/204955/",
-    "observed": "2026-12-31",
+    "observed": "2027-01-02",
     "available": true,
-    "maxOrder": 11200
+    "maxOrder": 10400
   },
   {
     "store": "kaiser",
@@ -336,12 +336,12 @@
     "price": 2500,
     "currency": "AMD",
     "url": "https://www.kaisersupermarket.am/product/tomato_cherry_kg/156134/",
-    "observed": "2027-01-01",
+    "observed": "2027-01-02",
     "available": true,
     "weight": true,
     "minWeight": 300,
     "weightStep": 300,
-    "maxOrder": 9000
+    "maxOrder": 6300
   },
   {
     "store": "supermarketAm",
